@@ -1,6 +1,7 @@
 # Human Motion Generation from Text, Scene, and Trajectory on NymeriaPlus
 
-[**Paper**](docs/paper/main.pdf) &nbsp;|&nbsp; [**Project Page**](https://lucaspilla.github.io/3d-scanning-and-spatial-learning/)
+[![Report](https://img.shields.io/badge/Report-PDF-red?style=flat-square)](docs/paper/main.pdf)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Website-yellow?style=flat-square)](https://lucaspilla.github.io/3d-scanning-and-spatial-learning/)
 
 <img width="864" height="656" alt="image" src="https://github.com/user-attachments/assets/6b6d6dfd-23c6-4b5c-8d9e-cf0f8c6d8f87" />
 
