@@ -2,7 +2,10 @@
 
 [**Paper**](docs/paper/main.pdf) &nbsp;|&nbsp; [**Project Page**](https://lucaspilla.github.io/3d-scanning-and-spatial-learning/)
 
-![Teaser](assets/teaser.jpg)
+<img width="864" height="656" alt="image" src="https://github.com/user-attachments/assets/6b6d6dfd-23c6-4b5c-8d9e-cf0f8c6d8f87" />
+
+<img width="1562" height="1168" alt="image" src="https://github.com/user-attachments/assets/34cd224b-154a-4240-8201-e6ad8bead8fd" />
+
 
 ## Setup
 
